@@ -1,20 +1,20 @@
 {
-  "updated": "2027-01-01T05:35:53+02:00",
+  "updated": "2027-01-01T03:49:19.793Z",
   "lessons": [],
   "books": [
     {
-      "id": "jahl-al-ahfad",
+      "id": "b1798773144542",
       "title": "جهل الأحفاد في زمن الإلحاد",
       "author": "محمد عادل",
       "source": "url",
-      "url": "https://raw.githubusercontent.com/mohammedadel-tabib/tabib-books/main/books/jahl-al-ahfad.pdf"
+      "url": "https://raw.githubusercontent.com/mohammedadel-tabib/tabib-books/main/books/b1798773144542.pdf"
     },
     {
-      "id": "baqarah",
+      "id": "b1798773265564",
       "title": "الآية التي غيرتني في سورة البقرة",
       "author": "محمد عادل",
       "source": "url",
-      "url": "https://raw.githubusercontent.com/mohammedadel-tabib/tabib-books/main/books/baqarah.pdf"
+      "url": "https://raw.githubusercontent.com/mohammedadel-tabib/tabib-books/main/books/b1798773265564.pdf"
     }
   ]
 }
