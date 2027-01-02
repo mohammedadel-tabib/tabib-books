@@ -1,5 +1,20 @@
 {
-  "updated": "2027-01-01T18:56:17.435Z",
+  "updated": "2027-01-02T12:47:41.682Z",
   "lessons": [],
-  "books": []
+  "books": [
+    {
+      "id": "b1798773144542",
+      "title": "جهل الأحفاد في زمن الإلحاد",
+      "author": "محمد عادل",
+      "source": "url",
+      "url": "https://raw.githubusercontent.com/mohammedadel-tabib/tabib-books/main/books/b1798773144542.pdf"
+    },
+    {
+      "id": "b1798773265564",
+      "title": "الآية التي غيرتني في سورة البقرة",
+      "author": "محمد عادل",
+      "source": "url",
+      "url": "https://raw.githubusercontent.com/mohammedadel-tabib/tabib-books/main/books/b1798773265564.pdf"
+    }
+  ]
 }
